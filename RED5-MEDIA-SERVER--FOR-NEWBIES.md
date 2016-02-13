@@ -7,13 +7,12 @@ http://red5.googlecode.com/svn/doc/trunk/reference/pdf/red5-reference-1.0.pdf
 
 
 ## INDEX
-***
 
 ===
 
 
 ### BASIC TOPICS
-
+***
 
 What is Red5
 
@@ -45,7 +44,7 @@ Community & Support
 ====
 
 ### ADVANCE TOPICS
-
+***
 
 Red5 Client
 
