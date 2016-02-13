@@ -8,11 +8,17 @@ While the open source version of red5 primarily uses RTMP protocol for capturing
 **Red5 capabilities common to both open source and profession versions:**
 
 * Streaming Video (FLV, F4V, MP4, 3GP) 
+
 * Streaming Audio (MP3, F4A, M4A, AAC) 
+
 * Recording Client Streams (FLV and AVC+AAC in FLV container) 
+
 * Shared Objects (real time data sharing)
+
 * Live Stream Publishing
+
 * Remoting (AMF)
+
 * Protocols supported: RTMP, RTMPT, RTMPS, and RTMPE 
 
 
