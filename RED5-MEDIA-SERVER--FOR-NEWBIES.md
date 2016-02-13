@@ -1,4 +1,4 @@
-## Red5 - Reference Documentation
+## Reference Documentation
 
 
 Special thanks to : Steven Gong, Paul Gregoire, Daniel Rossi for the original reference document version 1.0
