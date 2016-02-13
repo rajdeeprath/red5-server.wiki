@@ -55,7 +55,7 @@ Application Development
 ### Red5 API Reference
 ***
 	
-* JAVDOCS
+JAVDOCS
 
-* IMPORTANT API METHODS
+IMPORTANT API METHODS
 
