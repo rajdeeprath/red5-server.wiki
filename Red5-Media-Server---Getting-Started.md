@@ -17,7 +17,7 @@ http://red5.googlecode.com/svn/doc/trunk/reference/pdf/red5-reference-1.0.pdf
 
 [Obtaining & Installing Red5](Obtaining-And-Installing-Red5)
 
-Setup Live streaming
+[Setup Live Streaming](Setup-Live-Streaming)
 
 Record video from webcam
 
