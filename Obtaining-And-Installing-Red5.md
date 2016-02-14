@@ -31,6 +31,8 @@ You can choose one of the following methods for setting up Red5 open source medi
 
 ### RUNNING RED5 FROM ZIP
 
+***
+
 
 Latest stable builds are zipped and listed on the github page for download. You can find them here https://github.com/Red5/red5-server#latest-releases
 
@@ -52,6 +54,8 @@ You should then be able to see startup logs, which help you understand the start
 
 
 ### INSTALLING RED5 USING INSTALLER
+
+***
 
 
 
@@ -75,3 +79,31 @@ Installers are also listed on the GITHUB repository page:
 [INSTALLER-SCREENSHOT]
 
 ==========
+
+
+### BUILD RED5 FROM SOURCE
+
+***
+
+
+
+
+The Red5 project is currently a maven project. So you build red5 from source you will need to first install maven
+
+Guide to maven: [https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
+
+
+Next install the maven plugin for your editor if it isn't already there. ie: maven eclipse plugin
+
+Once maven is installed you can import the project into your ide using the standard import process for maven projects in your IDE.
+
+Maven will then automatically download all dependencies for the red5 server project from maven repository.After the downloading is finished you should see no errors in your imported project. (Warnings are ok)
+
+
+**You can find more instructions at the links given below**
+
+[https://github.com/Red5/red5-server#build-from-source](https://github.com/Red5/red5-server#build-from-source)
+
+[https://github.com/Red5/red5-server#eclipse](https://github.com/Red5/red5-server#eclipse)
+
+=====
