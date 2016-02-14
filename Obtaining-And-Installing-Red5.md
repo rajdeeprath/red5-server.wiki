@@ -107,3 +107,25 @@ Maven will then automatically download all dependencies for the red5 server proj
 [https://github.com/Red5/red5-server#eclipse](https://github.com/Red5/red5-server#eclipse)
 
 =====
+
+
+### INTEGRATE RED5 IN YOUR PROJECT USING JAR
+
+***
+
+
+If you have a larger project and wish to integrate RED5 in your project or a part of red5 functionality, you can do so by downloading the red5 jar from here:
+
+
+
+**Red5 Auto Builds**
+[https://builds.apache.org/view/M-R/view/OpenMeetings/job/Red5-server/](https://builds.apache.org/view/M-R/view/OpenMeetings/job/Red5-server/)
+
+
+These are auto-builds created from red5 source automatically at regular intervals. Copy the jar file to your build path and it should be accessible in your editor right away.
+
+
+If you are using a maven / gradle based project scaffold consider obtaining resources from red5 maven repository for simplicity and finer granularity. 
+
+**Red5 Maven REPO:**
+[http://mvnrepository.com/artifact/org.red5](http://mvnrepository.com/artifact/org.red5)
