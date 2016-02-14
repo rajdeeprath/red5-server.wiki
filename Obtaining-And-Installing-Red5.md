@@ -22,9 +22,11 @@ You can choose one of the following methods for setting up Red5 open source medi
 
 * [INSTALLING RED5 USING INSTALLER](#installing-red5-using-installer) : Download a platform specific installer for simple GUI driven installation
 
-* Download source from GITHUB and build the server from code on your system.
+* [BUILD RED5 FROM SOURCE](#build-red5-from-source) : Download source from GITHUB and build the server from code on your system.
 
-* Integrate red5 in your projects using the distributed JAR
+* [INTEGRATE RED5 IN YOUR PROJECT USING JAR
+
+](#integrate-red5-in-your-project-using-jar) : Integrate red5 in your projects using the distributed JAR
 
 ======
 
