@@ -18,7 +18,7 @@ You can choose one of the following methods for setting up Red5 open source medi
 
 
 
-* Download the zip which contains platform independent files for running the server.
+* [RUNNING RED5 FROM ZIP](#running-red5-from-zip) : Download the zip which contains platform independent files for running the server.
 
 * Download a platform specific installer for simple GUI driven installation
 
