@@ -12,6 +12,11 @@ NOTE: This guide will deal with red5 open source media server installation. Red5
 [TO DO]
 
 
+#### RED5 ESSENTIAL CHECKLIST
+
+
+[TO DO]
+
 
 ====
 
