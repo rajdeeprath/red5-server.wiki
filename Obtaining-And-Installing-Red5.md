@@ -25,3 +25,27 @@ You can choose one of the following methods for setting up Red5 open source medi
 * Download source from GITHUB and build the server from code on your system.
 
 * Integrate red5 in your projects using the distributed JAR
+
+======
+
+
+### RUNNING RED5 FROM ZIP
+
+
+Latest stable builds are zipped and listed on the github page for download. You can find them here https://github.com/Red5/red5-server#latest-releases
+
+
+* You can download the tarball (linux) or zip (windows and mac) as per your needs. 
+
+* Extract the contents of the archive toa executable directory location on your system.
+
+* Browse to the extracted content {red5-folder}/
+
+* Run the file red5-debug.bat or red5-debug.sh to get your server started. Depending on your platform security you may need to ensure that the bat/sh have executable permissions.
+
+You should then be able to see startup logs, which help you understand the startup process. It takes a few seconds for red5 to get ready.
+
+
+[STARTUP SCREENSHOT]
+
+======
