@@ -6,13 +6,14 @@ NOTE: This guide will deal with red5 open source media server installation. Red5
 
 
 
-RED5 SYSTEM REQUIREMENTS
+#### RED5 SYSTEM REQUIREMENTS
 
 
-TO DO
+[TO DO]
 
 
 
+====
 
 You can choose one of the following methods for setting up Red5 open source media server on your system.
 
