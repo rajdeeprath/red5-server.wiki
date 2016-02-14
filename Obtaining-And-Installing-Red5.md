@@ -49,3 +49,29 @@ You should then be able to see startup logs, which help you understand the start
 [STARTUP SCREENSHOT]
 
 ======
+
+
+### INSTALLING RED5 USING INSTALLER
+
+
+
+To make your setup simpler and user friendly, Red5 provides installer packages. Currently only windows is supported for the open source version, but you can expect installers for other platforms soon.
+
+Installers are also listed on the GITHUB repository page: 
+[https://github.com/Red5/red5-server#latest-releases](https://github.com/Red5/red5-server#latest-releases)
+
+
+
+* Download your red5 installer from https://builds.apache.org/view/M-R/view/OpenMeetings/job/red5-installer/
+
+* Double click to start installation
+
+* Provide destination for installation when asked. (Make sure to provide a folder which has executable permissions.)
+
+* Click next to finalize installation
+
+* If required you can run the installer with administrative permissions by right clicking and selecting “run as administrator” option.
+
+[INSTALLER-SCREENSHOT]
+
+==========
