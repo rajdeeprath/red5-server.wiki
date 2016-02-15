@@ -25,6 +25,7 @@ Live streaming involves capturing live audio and/or video feed from your camera 
 
 #### SETTING UP COMPONENTS
 
+=====
 
 ##### BROADCASTER SETUP
 ***
