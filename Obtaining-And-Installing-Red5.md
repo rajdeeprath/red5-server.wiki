@@ -31,9 +31,7 @@ You can choose one of the following methods for setting up Red5 open source medi
 
 * [BUILD RED5 FROM SOURCE](#build-red5-from-source) : Download source from GITHUB and build the server from code on your system.
 
-* [INTEGRATE RED5 IN YOUR PROJECT USING JAR](INTEGRATE RED5 IN YOUR PROJECT USING JAR)
-
-](#integrate-red5-in-your-project-using-jar) : Integrate red5 in your projects using the distributed JAR
+* [INTEGRATE RED5 IN YOUR PROJECT USING JAR](#integrate-red5-in-your-project-using-jar) : Integrate red5 in your projects using the distributed JAR
 
 ======
 
