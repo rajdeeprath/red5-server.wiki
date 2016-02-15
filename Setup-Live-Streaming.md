@@ -26,6 +26,8 @@ Live streaming involves capturing live audio and/or video feed from your camera 
 #### SETTING UP COMPONENTS
 
 
+##### BROADCASTER SETUP
+***
 
 * Download & install “Adobe Flash Media Live Encoder” from adobe’s website via the li9nk below:
 	
@@ -54,10 +56,13 @@ demo
 
 This concludes the broadcast process. Now you are successfully publishing a stream called “demo” to your media server endpoint “rtmp://localhost/live“. Flash media live encoder is the encoding software which captures raw data from your camera and/or microphone device(s) and encodes them into a single stream called demo using industry standard codecs.  
 
-====
-
 **Next we'll set up the subscribe process and see how to consume the broadcasted stream.**
 
+====
+
+
+##### SUBSCRIBER SETUP
+***
 
 * Ensure that you have the latest flash plugin installed on your system. To check for flash player or download visit this url: https://get.adobe.com/flashplayer/
 
